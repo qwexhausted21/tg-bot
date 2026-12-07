@@ -1,4 +1,4 @@
-﻿venv/
+venv/
 __pycache__/
 .env
 *.log
@@ -7,3 +7,21 @@ leads.db
 .vscode/
 wheels/
 .continue
+
+# Local secrets, runtime data and generated files
+.env.*
+!.env.example
+.venv/
+venv/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db-wal
+*.db-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+build/
+dist/
+*.egg-info/
